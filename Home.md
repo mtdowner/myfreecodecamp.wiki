@@ -4,6 +4,6 @@
 
 - [x] Survey Form
 - [x] Tribute Page
-- [ ] Technical Documentation Page
+- [x] Technical Documentation Page
 - [ ] Product Landing Page
 - [ ] Personal Portfolio Webpage
