@@ -1,9 +1,11 @@
-# FreeCodeCamp Projects and Other Things
+# FreeCodeCamp Certifications and Other Things
 
-## Certification projects:
+## Certification projects
 
+### Responsive Web Design Certification
+***
 - [x] Survey Form
-- [x] Tribute Page
+- [ ] Tribute Page
 - [ ] Technical Documentation Page
 - [ ] Product Landing Page
 - [ ] Personal Portfolio Webpage
